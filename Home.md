@@ -1,1 +1,1 @@
-Welcome to the meican wiki!
+Access the wiki here: [Official MEICAN wiki](http://wiki.rnp.br/display/secipo/MEICAN)
